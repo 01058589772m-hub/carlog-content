@@ -1,0 +1,858 @@
+{
+ "model": "byd-dolphin-kr",
+ "name": "BYD 돌핀",
+ "version": "2026-12-10",
+ "note": "메뉴 경로는 BYD 해외(영문) 설명서 기준이에요. 국내 차의 화면 이름과 다를 수 있어요. 공식 설명서와 판매사 안내가 우선이에요.",
+ "categories": {
+  "setup": "출고 직후 설정",
+  "key": "키·앱·소프트웨어",
+  "charge": "충전",
+  "care": "관리·비상"
+ },
+ "items": [
+  {
+   "id": "regen",
+   "category": "setup",
+   "title": "회생제동 세기",
+   "keywords": [
+    "회생제동",
+    "회생",
+    "원페달",
+    "멀미",
+    "감속"
+   ],
+   "summary": "표준·강함 두 단계예요. 아주 끄는 단계는 없어요.",
+   "path": "회생제동 버튼을 위아래로 굴리기 (설명서 p.71)",
+   "owner_notes": [
+    {
+     "text": "두 달 탄 차주: 회생제동을 끌 수 없어 멀미가 났다고 해요. 멀미가 나면 '표준'부터 써 보세요.",
+     "source": 4
+    }
+   ],
+   "trust": [
+    "official",
+    "owner1"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "drive-mode",
+   "category": "setup",
+   "title": "주행 모드",
+   "keywords": [
+    "주행모드",
+    "에코",
+    "스포츠",
+    "노멀",
+    "눈길",
+    "스노우"
+   ],
+   "summary": "노멀·에코·스포츠 중에 고르고, 눈길 모드는 따로 켜고 꺼요. 배터리가 낮거나 아주 춥고 더우면 스포츠 가속이 줄어들어요.",
+   "path": "MODE 스위치 (설명서 p.70)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "steering",
+   "category": "setup",
+   "title": "핸들 무게",
+   "keywords": [
+    "핸들",
+    "조향",
+    "스티어링",
+    "무게",
+    "컴포트"
+   ],
+   "summary": "컴포트·스포츠 두 가지예요. 긴급 차로유지가 작동 중일 때는 바뀌지 않아요.",
+   "path": "차량 › 주행 제어 › 조향 (설명서 p.61)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "avh",
+   "category": "setup",
+   "title": "오토홀드",
+   "keywords": [
+    "오토홀드",
+    "AVH",
+    "정차",
+    "브레이크",
+    "오류"
+   ],
+   "summary": "처음에는 꺼져 있고, 한 번 켜 두면 다음 시동 때도 켜진 채로 있어요.",
+   "path": "AVH 버튼 (설명서 p.104–105)",
+   "owner_notes": [
+    {
+     "text": "3,000km 탄 차주: 가속 페달을 끝까지 밟은 뒤 오토홀드가 안 풀리고 오류가 떴어요. 원인은 가속 페달이었고 보증으로 무상 교체받았대요. 같은 오류가 나면 서비스센터에 가 보세요.",
+     "source": 3
+    }
+   ],
+   "trust": [
+    "official",
+    "owner1"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "screen",
+   "category": "setup",
+   "title": "화면 가로·세로",
+   "keywords": [
+    "화면",
+    "회전",
+    "세로",
+    "가로",
+    "디스플레이"
+   ],
+   "summary": "핸들의 화면 모드 버튼으로 돌려요. 설명서는 주행 중에는 가로 화면을 권해요.",
+   "path": "핸들 화면 모드 버튼 (설명서 p.58, p.142)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "ldw",
+   "category": "setup",
+   "title": "차선 이탈 경고 방식",
+   "keywords": [
+    "차선",
+    "차로",
+    "이탈",
+    "경고음",
+    "진동",
+    "LDW"
+   ],
+   "summary": "경고를 소리만 / 핸들 진동만 / 둘 다 중에서 고를 수 있어요.",
+   "path": "ADAS › 안전 보조 › 차선 이탈 보조 › 경고 방식 (설명서 p.122)",
+   "owner_notes": [
+    {
+     "text": "두 달 탄 차주: 차로 유지가 경고음 없이 자주 풀리고, 왼쪽·오른쪽 차선 사이를 오간다고 해요. 핸들에서 손을 떼지 마세요.",
+     "source": 4
+    }
+   ],
+   "trust": [
+    "official",
+    "owner1"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "elka",
+   "category": "setup",
+   "title": "긴급 차로유지(ELKA)",
+   "keywords": [
+    "긴급",
+    "차로유지",
+    "ELKA",
+    "회피"
+   ],
+   "summary": "켜기·끄기만 있어요. 눈·비·안개 속에서는 잘 안 될 수 있어요.",
+   "path": "ADAS › 안전 보조 › 긴급 차로유지 보조 (설명서 p.124)",
+   "owner_notes": [
+    {
+     "text": "두 달 탄 차주: 뒤차가 차선을 물고 들어오자 살짝 피해 줬다고 해요.",
+     "source": 4
+    }
+   ],
+   "trust": [
+    "official",
+    "owner1"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "tsr",
+   "category": "setup",
+   "title": "표지판 속도 인식",
+   "keywords": [
+    "표지판",
+    "제한속도",
+    "속도",
+    "TSR",
+    "ISLC",
+    "과속"
+   ],
+   "summary": "이걸 끄면 크루즈의 제한속도 맞춤(ISLC)도 같이 꺼져요. ISLC는 크루즈를 쓰는 중, 시속 30~150km에서만 돼요.",
+   "path": "ADAS › 안전 보조 › 교통 표지 인식 (설명서 p.119–120)",
+   "owner_notes": [
+    {
+     "text": "두 달 탄 차주: 계기판에 뜨는 제한속도가 잘 안 맞는다고 해요.",
+     "source": 4
+    }
+   ],
+   "trust": [
+    "official",
+    "owner1"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": "dms",
+   "category": "setup",
+   "title": "졸음·전방주시 경고",
+   "keywords": [
+    "졸음",
+    "주시",
+    "DMS",
+    "운전자",
+    "경고",
+    "카메라"
+   ],
+   "summary": "출고 때 켜져 있어요. 핸들 스크롤 버튼으로 15분 멈출 수 있어요. '운전자 주의 경고' 설정은 그 주행에만 적용되고 다음 주행에서 기본값으로 돌아가요.",
+   "path": "차량 › 실내 감지 (설명서 p.127–128)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "child",
+   "category": "setup",
+   "title": "아이 두고 내림 감지",
+   "keywords": [
+    "아이",
+    "어린이",
+    "감지",
+    "두고내림",
+    "경보"
+   ],
+   "summary": "시동을 켤 때마다 다시 켜져요. 끄기·5분 미루기는 이번 주행에만 적용돼요. 앱으로 문을 열어도 경보가 꺼지지 않고, 배터리가 낮으면 감지가 안 될 수 있어요.",
+   "path": "차량 › 실내 감지 › 어린이 감지 (설명서 p.128–129)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": "끄지 않기를 권해요.",
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "bsd",
+   "category": "setup",
+   "title": "사각지대·문 열림 경고",
+   "keywords": [
+    "사각지대",
+    "BSD",
+    "후측방",
+    "DOW",
+    "문열림",
+    "후방"
+   ],
+   "summary": "사각지대·후방 교차·문 열림 경고를 하나씩 켜고 끌 수 있어요. 끄면 계기판 표시도 사라져요.",
+   "path": "ADAS › 안전 보조 (설명서 p.125–126)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": "켜 두기를 권해요.",
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "autolock",
+   "category": "setup",
+   "title": "문 자동 잠금",
+   "keywords": [
+    "잠금",
+    "자동잠금",
+    "문",
+    "창문",
+    "키"
+   ],
+   "summary": "시속 8km를 넘으면 문이 잠기고, 시동을 끄면 전부 열려요. 키로 창문 올리기·내리기는 따로 켜요.",
+   "path": "잠금 › 창문 (설명서 p.49–52)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "nfc",
+   "category": "key",
+   "title": "NFC 카드키",
+   "keywords": [
+    "카드키",
+    "NFC",
+    "카드",
+    "키",
+    "잠금"
+   ],
+   "summary": "시동이 꺼진 상태에서 운전석 사이드미러의 표시에 2cm 안으로 1~2초 대면 잠기거나 열려요. 시동이 켜져 있거나 문이 움직이는 중에는 안 돼요. 잃어버리면 판매사에서 막고 다시 등록해요.",
+   "path": "운전석 사이드미러 표시 (설명서 p.47–48, 51)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "phonekey",
+   "category": "key",
+   "title": "휴대폰·워치 디지털키",
+   "keywords": [
+    "디지털키",
+    "폰키",
+    "워치",
+    "삼성월렛",
+    "휴대폰"
+   ],
+   "summary": "휴대폰이나 워치로 문을 열고 시동을 걸 수 있다는 차주 글이 여럿 있어요. 등록 메뉴 이름은 아직 확인 전이에요.",
+   "path": null,
+   "owner_notes": [
+    {
+     "text": "두 달 탄 차주: 키 없이 휴대폰·워치로 문을 열고 시동을 건대요.",
+     "source": 4
+    },
+    {
+     "text": "1,430km 탄 차주: 삼성월렛 디지털키가 된대요.",
+     "source": 5
+    }
+   ],
+   "trust": [
+    "owners"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "door-alert",
+   "category": "key",
+   "title": "문 안 잠김 앱 알림",
+   "keywords": [
+    "알림",
+    "문",
+    "잠김",
+    "앱",
+    "푸시"
+   ],
+   "summary": "설정해 두어도 알림이 오지 않았다는 차주 글이 있어요. 내릴 때 직접 확인하세요.",
+   "path": null,
+   "owner_notes": [
+    {
+     "text": "1,430km 탄 차주: 설정은 있는데 문을 안 잠가도 앱 알림이 오지 않았대요.",
+     "source": 5
+    }
+   ],
+   "trust": [
+    "owner1"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "id": "no-apk",
+   "category": "key",
+   "title": "외부 앱 설치 금지",
+   "keywords": [
+    "외부앱",
+    "APK",
+    "개발자모드",
+    "앱설치",
+    "오토락"
+   ],
+   "summary": "BYD코리아가 2026-11-11 고지문으로 검증 안 된 외부 앱의 설치·사용 중단을 요청했어요. 11-18 업데이트 뒤 일부 비공식 기능(휴대폰 위치로 문 자동 잠금 등)이 꺼졌어요.",
+   "path": null,
+   "owner_notes": [
+    {
+     "text": "차주들은 내비 멈춤, 글자 크기, 시동 때 내비 자동 실행 같은 불편을 외부 앱으로 보완해 왔다고 해요.",
+     "source": 6
+    }
+   ],
+   "trust": [
+    "news"
+   ],
+   "warn": "주행 중 영상 제한을 푸는 등 시스템을 바꾸면 법적 책임이 생길 수 있다고 BYD코리아가 밝혔어요.",
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "id": "ota",
+   "category": "key",
+   "title": "소프트웨어 업데이트(OTA)",
+   "keywords": [
+    "업데이트",
+    "OTA",
+    "소프트웨어",
+    "버전"
+   ],
+   "summary": "P단에 세우고, 통신이 잘 되는 곳에서, 배터리를 넉넉히 채운 뒤 해요. 업데이트 중에는 충전·방전이 안 되고, 차를 움직이거나 OBD 단자에 기기를 꽂으면 안 돼요. 실패하면 다시 해 보고, 계속 실패하면 판매사에 문의해요.",
+   "path": "시스템 › 버전 (설명서 p.143–144)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "known",
+   "category": "key",
+   "title": "알려진 불편 모음",
+   "keywords": [
+    "불편",
+    "단점",
+    "실내등",
+    "안전띠",
+    "컵홀더",
+    "트렁크"
+   ],
+   "summary": "아직 고칠 방법이 없는 것들이에요. 미리 알면 덜 놀라요.",
+   "path": null,
+   "owner_notes": [
+    {
+     "text": "1,430km 탄 차주: 신호 대기 뒤 앞차 출발 알림이 없대요.",
+     "source": 5
+    },
+    {
+     "text": "두 달 탄 차주: 실내등이 어둡고, 썬팅 뒤 화면이 어두워지는데 따로 밝기 조절이 안 된대요. 전 좌석 안전띠를 안 매면 계속 울리고, 비 오면 트렁크 버튼 쪽에 물이 고이고, 컵홀더가 작대요.",
+     "source": 4
+    }
+   ],
+   "trust": [
+    "owners"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "sched-charge",
+   "category": "charge",
+   "title": "예약 충전",
+   "keywords": [
+    "예약충전",
+    "충전",
+    "시간",
+    "완속",
+    "심야"
+   ],
+   "summary": "처음에는 꺼져 있어요. 켜고 시작 시각과 반복을 정해 저장해요. 완속(AC)에서만 되고, 배터리가 너무 낮으면 안 돼요.",
+   "path": "충전 예약 화면 (설명서 p.85)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "precond",
+   "category": "charge",
+   "title": "출발 예약·예열",
+   "keywords": [
+    "예열",
+    "출발예약",
+    "겨울",
+    "히터",
+    "배터리예열"
+   ],
+   "summary": "출발 시각과 반복을 정하면 배터리와 실내를 미리 데워요. 배터리가 40% 넘게 있어야 해요. 겨울 아침에 유용해요.",
+   "path": "출발 예약 화면 (설명서 p.86–87)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "unplug",
+   "category": "charge",
+   "title": "충전기가 안 빠질 때",
+   "keywords": [
+    "충전기",
+    "케이블",
+    "안빠짐",
+    "잠금",
+    "급속중지"
+   ],
+   "summary": "잠금을 푼 뒤 30초 안에 빼야 해요. 늦으면 다시 잠겨요. 급속 충전을 멈출 때는 잠금 해제 버튼을 3초 안에 두 번 눌러요.",
+   "path": "에너지 › 충전/방전 › 충전구 잠금 (설명서 p.82, 84, 88)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "v2l",
+   "category": "charge",
+   "title": "V2L(차 전기 쓰기)",
+   "keywords": [
+    "V2L",
+    "방전",
+    "캠핑",
+    "전기",
+    "콘센트"
+   ],
+   "summary": "방전 어댑터를 충전구에 꽂아 써요. 쓰기 전에 도난 경보를 풀고, 배터리가 15% 이상이어야 해요.",
+   "path": "충전구 + 방전 어댑터 (설명서 p.87–89)",
+   "owner_notes": [],
+   "trust": [
+    "official",
+    "news"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1,
+    7
+   ]
+  },
+  {
+   "id": "dc-fast",
+   "category": "charge",
+   "title": "급속 충전 실사용",
+   "keywords": [
+    "급속",
+    "충전속도",
+    "80",
+    "DC"
+   ],
+   "summary": "배터리가 낮을 때 시작하면 급속 충전이 더 빨라요.",
+   "path": "(설명서 p.78–79)",
+   "owner_notes": [
+    {
+     "text": "3,000km 탄 차주: 배터리가 작아서 80%까지 금방 찬대요.",
+     "source": 3
+    }
+   ],
+   "trust": [
+    "official",
+    "owner1"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "winter-range",
+   "category": "charge",
+   "title": "겨울 주행거리",
+   "keywords": [
+    "겨울",
+    "주행거리",
+    "전비",
+    "추위",
+    "저온"
+   ],
+   "summary": "실내 충전이 좋고, 추우면 충전이 오래 걸려요. 국내 인증 저온 주행거리는 기본형 270km예요.",
+   "path": "(설명서 p.78–79)",
+   "owner_notes": [
+    {
+     "text": "3,000km 탄 차주: 평소 실제 주행거리는 300km 초중반이래요.",
+     "source": 3
+    },
+    {
+     "text": "커뮤니티에 정리된 유튜브 시험: 영하 6.5도보다 추운 날 225.8km를 달리고 4% 남았대요.",
+     "source": 8
+    }
+   ],
+   "trust": [
+    "official",
+    "owner1",
+    "video"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1,
+    3,
+    8
+   ]
+  },
+  {
+   "id": "tire",
+   "category": "care",
+   "title": "타이어 공기압",
+   "keywords": [
+    "타이어",
+    "공기압",
+    "TPMS",
+    "바람"
+   ],
+   "summary": "운전석 문틀 라벨의 값을 따라요(해외 설명서는 2.5bar). 3시간 넘게 세워 둔 차가운 상태에서 재요. 기준의 80% 밑이면 경고가 떠요. 타이어를 바꾸거나 위치를 바꾸면 판매사에서 센서를 다시 맞춰야 해요.",
+   "path": "운전석 문틀 라벨 (설명서 p.129–130, 179–181)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "wiper",
+   "category": "care",
+   "title": "와이퍼 교체 위치",
+   "keywords": [
+    "와이퍼",
+    "교체",
+    "서비스모드"
+   ],
+   "summary": "화면에서 앞 와이퍼 점검을 켜면 와이퍼가 세울 수 있는 자리로 와요. 6개월쯤마다 바꿔요.",
+   "path": "서비스 › 점검 › 앞 와이퍼 점검 (설명서 p.179)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "service",
+   "category": "care",
+   "title": "정비 주기",
+   "keywords": [
+    "정비",
+    "점검",
+    "주기",
+    "브레이크액",
+    "냉각수",
+    "필터"
+   ],
+   "summary": "대부분의 점검은 24개월 또는 3만km 중 먼저 오는 때예요. 브레이크액은 24개월, 모터 냉각수는 6년 또는 9만km. 고전압 배터리는 6개월에 한 번 완충한 뒤 많이 써서 보정해 줘요.",
+   "path": "(설명서 p.166–167)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": "국내 보증 수첩이 우선이에요.",
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "storage",
+   "category": "care",
+   "title": "오래 세워 둘 때",
+   "keywords": [
+    "장기주차",
+    "방전",
+    "12V",
+    "보관"
+   ],
+   "summary": "한 달 넘게 세워 둘 때는 충전해 두고 한 달에 한 번쯤 시동을 걸어요. 시동이 꺼진 상태로 12V 전원을 오래 쓰지 않아요.",
+   "path": "(설명서 p.160, 175)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "winter-care",
+   "category": "care",
+   "title": "겨울 관리",
+   "keywords": [
+    "겨울",
+    "워셔액",
+    "에어컨",
+    "타이어",
+    "눈"
+   ],
+   "summary": "추운 달에도 에어컨을 주 1회 10분 넘게 돌려요. 워셔액은 pH 6.5~10짜리를 쓰고 식초를 넣지 않아요. 영상 7도 밑에서는 겨울 타이어를 권해요.",
+   "path": "(설명서 p.107, 178)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "id": "key-dead",
+   "category": "care",
+   "title": "스마트키 배터리가 다 됐을 때",
+   "keywords": [
+    "스마트키",
+    "배터리",
+    "방전",
+    "시동",
+    "기계식키"
+   ],
+   "summary": "기계식 키로 문을 열어요. 스마트키를 보조 대시보드의 '배터리 없음' 표시 위에 올리고, 브레이크를 밟은 채 시동 버튼을 눌러요.",
+   "path": "(설명서 p.184)",
+   "owner_notes": [],
+   "trust": [
+    "official"
+   ],
+   "warn": null,
+   "verified_by_owner": false,
+   "checked": "2026-12-10",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": 1,
+   "title": "BYD 돌핀 설명서(영문, 2026-01 판)",
+   "url": "https://www.byd.com/material/byd-dolphin/BYD%20DOLPHIN%EF%BC%882023%2625%EF%BC%89Owner%27s%20Manual-Left-hand%20Drive-20260112-EN.pdf"
+  },
+  {
+   "id": 3,
+   "title": "클리앙 — 돌핀 스탠다드 3,000km 사용기",
+   "url": "https://www.clien.net/service/board/cm_car/19185851"
+  },
+  {
+   "id": 4,
+   "title": "뽐뿌 — 돌핀 두 달 후기(2,500km)",
+   "url": "https://m.ppomppu.co.kr/new/bbs_view.php?id=car&no=969809"
+  },
+  {
+   "id": 5,
+   "title": "미코 — 돌핀 1,430km 사용 소감",
+   "url": "https://meeco.kr/big/41827576"
+  },
+  {
+   "id": 6,
+   "title": "위키트리 — BYD코리아 외부 앱 고지(2026-11-19)",
+   "url": "https://www.wikitree.co.kr/articles/1175954"
+  },
+  {
+   "id": 7,
+   "title": "이투데이 — 돌핀 출시 기사",
+   "url": "https://www.etoday.co.kr/news/view/2553416"
+  },
+  {
+   "id": 8,
+   "title": "다모앙 — BYD 겨울 주행거리 시험 영상 정리",
+   "url": "https://damoang.net/car/122228"
+  }
+ ]
+}

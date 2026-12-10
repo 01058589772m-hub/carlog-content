@@ -1,0 +1,6 @@
+{
+ "updated": "2026-12-10",
+ "models": [
+  { "id": "byd-dolphin-kr", "name": "BYD 돌핀", "file": "guide/byd-dolphin-kr.json", "version": "2026-12-10" }
+ ]
+}
